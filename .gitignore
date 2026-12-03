@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.aws-sam/
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+dist/
+build/
+*.zip
+.idea/
+.vscode/
+.DS_Store
